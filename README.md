@@ -1,4 +1,4 @@
-# Luan S. Almeida
+# Luan Almeida
 
 ### Software Developer in Progress | Technology & Design
 
