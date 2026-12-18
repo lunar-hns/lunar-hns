@@ -1,4 +1,4 @@
-# Luan (Lunar)
+# Luan S. Almeida
 
 ### Software Developer in Progress | Technology & Design
 
