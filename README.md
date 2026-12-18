@@ -1,66 +1,51 @@
-# LUNAR.HNS
+# Luan | Front-End Developer
 
-### Developer · Designer · Creative Mind
+**Front-End Development · Web Technologies · UI Design**
 
-*Building things, exploring ideas and connecting different worlds.*
+I build web projects with a focus on clean interfaces, usability and practical solutions. My background includes Graphic Design and Computer Science studies, combining visual design knowledge with software development.
 
----
+Currently focused on improving my Front-End skills, developing personal projects and expanding my knowledge of modern web technologies.
 
-Hello, I'm **Luan** — a multidisciplinary learner interested in technology, design and creative development.
+### Technical Skills
 
-My journey combines experiences in Graphic Design, Computer Science and independent software development. I enjoy exploring different fields, experimenting with new technologies and turning ideas into functional projects.
-
-I believe creativity doesn't belong to a single discipline. Sometimes the best solutions come from connecting knowledge that seems completely unrelated.
-
-### `01 / ABOUT ME`
-
-- 💻 Exploring Front-End Development and modern web technologies.
-- 🎨 Background in Graphic Design and Computer Graphics.
-- 🌐 Building my own digital space at [hollowns.com](https://hollowns.com).
-- 🐧 Linux enthusiast, always experimenting with tools and environments.
-- 🧠 Self-directed learner with an interest in understanding how things work.
-- 🎮 Into games, music, digital art and Japanese culture.
-
-### `02 / TECH STACK`
-
-**Languages & Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-181818?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-181818?style=flat-square&logo=css3&logoColor=1572B6)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-181818?style=flat-square&logo=typescript&logoColor=3178C6)
-![React](https://img.shields.io/badge/React-181818?style=flat-square&logo=react&logoColor=61DAFB)
+**Development**
+- HTML5, CSS3, JavaScript, TypeScript
+- React
+- Tailwind CSS
 
 **Tools & Environment**
+- Git & GitHub
+- Linux
+- Docker
 
-![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git&logoColor=F05032)
-![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux&logoColor=FCC624)
-![Docker](https://img.shields.io/badge/Docker-181818?style=flat-square&logo=docker&logoColor=2496ED)
+### Current Focus
 
-### `03 / CURRENTLY EXPLORING`
+- Front-End Development
+- Responsive Web Design
+- UI/UX and interface development
+- Modern web technologies
+- Personal projects and practical applications
 
-- Modern Front-End development.
-- UI/UX and digital experiences.
-- Creative coding and personal projects.
-- Linux environments and self-hosted applications.
-- New ways to combine design and technology.
+### Projects & Portfolio
 
-### `04 / BEYOND THE SCREEN`
+Explore my personal projects, experiments and ongoing work:
 
-Technology is a big part of my life, but not the only one.
+**[hollowns.com](https://hollowns.com)**
 
-I enjoy music, games, drawing, languages, digital art and exploring different forms of expression.
+### Background
 
-I'm always collecting references, learning something new and looking for the next idea worth building.
+- Graphic Design & Computer Graphics — SAGA (2019–2021)
+- Computer Science — University studies
+- Independent studies in Front-End Development
+- Professional experience in Design
 
-### `05 / FIND ME`
+### Contact
 
-🌐 **Website:** [hollowns.com](https://hollowns.com)
-
-💻 **GitHub:** [Lunar.hns](https://github.com/Lunar-hns)
+- **Portfolio:** https://hollowns.com
+- **GitHub:** You're already here.
 
 ---
 
 <p align="center">
-  <sub>「 Always learning. Always creating. 」</sub>
+  <sub>Designing, developing and continuously improving.</sub>
 </p>
